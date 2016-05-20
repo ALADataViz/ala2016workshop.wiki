@@ -2,7 +2,7 @@
 ## Thursday, June 23, 2016, 8:00AM - 5:00PM (includes travel time)
 
 <p>Visualization is an increasingly powerful means of exploring and communicating data, especially in the areas of government documents and geospatial information. While not every specialist in these areas can undertake extensive training in visualization, even learning basic data cleaning and visualization techniques can greatly enhance library
-services in these areas. 
+services in these areas.  
 
 This pre-conference program will lead participants through a series of hands-on exercises designed to help them learn both data cleaning techniques and data visualization principles. First, a short introduction to visualization as it relates to government documents and geospatial information will prepare participants for the hands-on portions of the program. Next, participants will learn best practices and recommendations for confronting the complexities of government data. Participants will also learn to work with freely available GIS and visualization tools to transform the data and communicate results. Next, participants will go through a visualization exercise during which the instructors will share technical information about visualization software and design tips that will carry across different projects. 
 
