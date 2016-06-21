@@ -9,3 +9,20 @@ This pre-conference program will lead participants through a series of hands-on 
 The hands-on period will be followed by open work time, during which participants will have the chance to explore and interact with the data and software, as well as ask questions of the instructors. After the open work time, a feedback session will allow participants to share their work with the group and practice giving and receiving feedback on their visualization choices. Finally, the program will conclude with an open discussion of the development of scalable library visualization services targeted to government documents and geospatial information. 
 
 The program will include a catered lunch and time to consult with the presenters on individual projects. The start and end time for this event include travel from the conference to the University of Central Florida Library; a shuttle will be provided.
+
+## Schedule
+### Morning - 9 - 12
+* introduction - 9 - 10
+* three tools 10 -12
+* excel 10 - 10:40
+* cytoscape 10:40 - 11:20
+* cartodb 11:20 - 12:00
+  
+- Afternoon - 1 - 4
+  - advanced tools - 1 - 1:30
+  - explore/visualizaiton
+    - intro - 1:30 - 1:45
+    - Academic library data + edge file with consortia membership
+  - groups of 2/3 - 1:45 - 3:00
+  - review their work - 3:00 - 3:30
+  - documentation/best practices - 3:30 - 4:00
