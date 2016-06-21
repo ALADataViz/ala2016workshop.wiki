@@ -12,17 +12,17 @@ The program will include a catered lunch and time to consult with the presenters
 
 ## Schedule
 ### Morning - 9 - 12
-* introduction - 9 - 10
-* three tools 10 -12
- * excel 10 - 10:40
- * cytoscape 10:40 - 11:20
- * cartodb 11:20 - 12:00
-  
+* 9:00 - 10:00 - Introduction to data visualization and the workshop
+* 10:00 - 12:00 - Exploring three tools for data visualization
+ * 10:00 - 10:40 - Cytoscape
+ * 10:40 - 11:20 - Excel
+ * 11:20 - 12:00 - CartoDB
+
+### Lunch 12 - 1
 ### Afternoon - 1 - 4
-* advanced tools - 1 - 1:30
-* explore/visualizaiton
-    - intro - 1:30 - 1:45
-    - Academic library data + edge file with consortia membership
-* groups of 2/3 - 1:45 - 3:00
-* review their work - 3:00 - 3:30
-* documentation/best practices - 3:30 - 4:00
+* 1:00 - 1:30 - Advanced data visualization tools
+* 1:30 - 3:30 - Hands on data visualization/data exploration
+ - 1:30 - 1:45 - Introduction to the data
+ - 1:45 - 3:00 - Work in groups of 2-3 people on data visualization
+ - 3:00 - 3:30 - Present data visualizations to group
+- 3:30 - 4:00 - Documenting data visualization and best practices
