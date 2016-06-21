@@ -14,9 +14,9 @@ The program will include a catered lunch and time to consult with the presenters
 ### Morning - 9 - 12
 * introduction - 9 - 10
 * three tools 10 -12
-- excel 10 - 10:40
-- cytoscape 10:40 - 11:20
-- cartodb 11:20 - 12:00
+ * excel 10 - 10:40
+ * cytoscape 10:40 - 11:20
+ * cartodb 11:20 - 12:00
   
 ### Afternoon - 1 - 4
 * advanced tools - 1 - 1:30
