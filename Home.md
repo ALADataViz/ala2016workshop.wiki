@@ -15,7 +15,7 @@ The program will include a catered lunch and time to consult with the presenters
 * 9:00 - 10:00 - Introduction to data visualization and the workshop
 * 10:00 - 12:00 - Exploring three tools for data visualization
  * 10:00 - 10:40 - Cytoscape
- * 10:40 - 11:20 - Excel
+ * 10:40 - 11:20 - [Excel](https://github.com/ALADataViz/ala2016workshop/wiki/Excel-Tutorial)
  * 11:20 - 12:00 - CartoDB [Please create an account before the workshop!](http://bit.ly/cartodblog)
 
 ### Lunch 12 - 1
