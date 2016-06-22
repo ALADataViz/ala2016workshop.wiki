@@ -1,5 +1,6 @@
 ## MAG1: Making Sense of Data through Visualization
 ## Thursday, June 23, 2016, 8:00AM - 5:00PM (includes travel time)
+###[View the slides](https://docs.google.com/presentation/d/1XgxXxrPcv2UaVSeAh4CPAmTYBKnYH4op6vGSguESUAg/edit?usp=sharing)
 
 Visualization is an increasingly powerful means of exploring and communicating data, especially in the areas of government documents and geospatial information. While not every specialist in these areas can undertake extensive training in visualization, even learning basic data cleaning and visualization techniques can greatly enhance library
 services in these areas.  
