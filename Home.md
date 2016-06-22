@@ -25,5 +25,5 @@ The program will include a catered lunch and time to consult with the presenters
 * 1:30 - 3:30 - Hands on data visualization/data exploration
  - 1:30 - 1:45 - Introduction to the data
  - 1:45 - 3:00 - Work in groups of 2-3 people on data visualization
- - 3:00 - 3:30 - Present data visualizations to group [add to google doc](https://docs.google.com/presentation/d/1YzOpxm1goESE5-qBig76q1ITxivKvrsLb5y2PYhItgw/edit?usp=sharing)
+ - 3:00 - 3:30 - Present data visualizations to group ([add to google doc](https://docs.google.com/presentation/d/1YzOpxm1goESE5-qBig76q1ITxivKvrsLb5y2PYhItgw/edit?usp=sharing))
 - 3:30 - 4:00 - Documenting data visualization and best practices
