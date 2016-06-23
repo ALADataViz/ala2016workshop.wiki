@@ -55,7 +55,7 @@ To upload your data click on:
 
 Your maps from the drop down by your name:
 
-<img width=600 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/yourmaps.JPG"
+<img width=600 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/yourmaps.JPG">
 
 Here are quick snapshots of each dataset to help you pick one!
 
