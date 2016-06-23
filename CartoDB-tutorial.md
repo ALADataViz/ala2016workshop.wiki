@@ -45,15 +45,15 @@ Select a dataset and make a map.
 
 <img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/datagit.JPG">
 
-Once you are on the page with data just click on a dataset and get to the "Raw" file screen.
+Once you are on the page with data just click on a dataset and get to the "view raw" file screen.
 
 <img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/rawgit.JPG">
 
-Just click on "raw" and the file will download.
+Just click on "view raw" and the file will download.
 
 Here are quick snapshots of each dataset to help you pick one!
 
-Orlando crime](http://bit.ly/orlandocrime)
+[Orlando crime](http://bit.ly/orlandocrime)
 
 [Bike lanes (existing and proposed)](http://bit.ly/orlandobikelanes)
 
@@ -64,6 +64,8 @@ Orlando crime](http://bit.ly/orlandocrime)
 [Population and Census tracts 2014 ACS](http://bit.ly/OrlandoACS)
 
 [Bird Tracking Belgium](http://bit.ly/belgiumbirds)
+
+[Once you have made a map share it here](http://bit.ly/livenotesALA) You can export an image and then provide some context for your map choices.
 
 
 
