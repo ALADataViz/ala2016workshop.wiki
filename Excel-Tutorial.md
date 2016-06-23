@@ -85,5 +85,7 @@ We're going to be using PivotTables to summarize and reorganize our data for vis
           - Drag "Pressure(millibars)" to Values
           - Change both to Average
      - Prepare chart
+          - Copy all values
+          - Paste to another area of the sheet
           - Select wind and pressure averages
-          - Insert scatterplot
+          - Insert scatter plot
