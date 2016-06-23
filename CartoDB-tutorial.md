@@ -34,8 +34,6 @@
  
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/changebasemaps.jpg">
 
-2. Finally, export your map and copy and paste it into the workshop <a href="https://goo.gl/Yde3w8" target="_blank">google doc's Map Gallery</a>
-    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%204.32.24%20PM.jpg">
 
 ### Adding your own data
 1. Download the class dataset: <a href="http://gis.ucla.edu/geodata/dataset/e92fc5f7-afe5-4455-b7f4-6e4f663e9dd8/resource/b77bff77-fd62-43fe-8df6-b09171c40d7e/download/la-times-photo-archive.csv" target="_blank">LA Times Photo Archive</a>
