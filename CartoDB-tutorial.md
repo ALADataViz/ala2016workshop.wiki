@@ -35,71 +35,9 @@
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/changebasemaps.jpg">
 
 
-### Adding your own data
-1. Download the class dataset: <a href="http://gis.ucla.edu/geodata/dataset/e92fc5f7-afe5-4455-b7f4-6e4f663e9dd8/resource/b77bff77-fd62-43fe-8df6-b09171c40d7e/download/la-times-photo-archive.csv" target="_blank">LA Times Photo Archive</a>
-2. In CartoDB, go back to your dashboard.  If you are in DATA or MAP edit mode, click on the bent arrow at the top left of your window:
-    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%205.16.07%20PM.jpg">
-3. If you are in Maps view, switch to Dataset view
-    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%205.20.12%20PM.jpg">
-4. Click on the new dataset button
+### Working with other data
 
-    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%205.24.20%20PM.jpg">
-1. Find and add the class dataset that you downloaded, and click on the "Connect dataset" button
-1. Inspect the data in data view (what do you notice?), and then switch to "MAP VIEW"
-1. Navigate the map until you are centered in Los Angeles
-    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/latimesmap1.jpg">
+I have prepared several datasets for you to explore and make some maps with. Each one is a little different in content and scope. Some have points others have polygons. Some have dates and others have categories that you can interact with. Work alone or with a team. Select a dataset and make a map. 
 
-***
-### Break for visualization exercise
-***
-### Creating interactivity
-
-We would like a photo to appear when we hover over each marker. Also, if you click on a marker, we would like the popup window to show a larger photo.
-
-1. Click on the infowindow icon
-1. Change the width to 400
-1. Click on the "change HTML" button
-
-    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/infowindow_click2.png">
-1. Type the following code into the custom HTML window:
-
-	```html
-	<div class="cartodb-popup v2">
-		<a href="#close" class="cartodb-popup-close-button close">x</a>
-		<div class="cartodb-popup-content-wrapper">
-			<div class="cartodb-popup-content">
-				<p>{{title}}</p>
-				<a href="{{imageurl}}" target="_blank">
-					<img width=200 src="{{imageurl}}">
-				</a>
-			</div>
-		</div>
-		<div class="cartodb-popup-tip-container"></div>
-	</div>
-	```
-1. Switch to the "Hover" tab
-1. Click on the "Change HTML"
-1. Enter the following code:
-
-	```html
-	<div class="cartodb-tooltip-content-wrapper">
-		<div class="cartodb-tooltip-content">
-			<p><img width=100 src={{imageurl}}></p>
-		</div>
-	</div>
-	```
-
-### Publish your map
-1. Find and click the "VISUALIZE" button on the top right hand corner of the page
-1. Click the "OK, CREATE MAP" button
-1. Click the "Edit metadata..." link
-
-    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/edit_metadata.png">
-1. Add a title (Map Name) and Description and save
-1. Go to "Options" and add "Fixed title" and "Fixed description"
-   
-    <img width=200 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/latimes-options.jpg">
-1. Find and click the "PUBLISH" button on the top right hand corner of the page
-1. Notice the different options to publish your map. Share your map by copying and pasting the "get the link" url in the <a href="https://goo.gl/Yde3w8" target="_blank">class notebook</a>
 
 
