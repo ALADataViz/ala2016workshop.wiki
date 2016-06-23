@@ -39,5 +39,7 @@
 
 I have prepared several datasets for you to explore and make some maps with. Each one is a little different in content and scope. Some have points others have polygons. Some have dates and others have categories that you can interact with. Work alone or with a team. Select a dataset and make a map. 
 
+[Orlando crime](http://bit.ly/orlandocrime)
+
 
 
