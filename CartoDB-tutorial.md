@@ -1,0 +1,38 @@
+# Getting started
+### Create a CartoDB account
+1. Go to the CartoDB [academic sign up page](https://cartodb.com/signup?plan=academy)
+   
+### Create your first map
+1. Once logged in, look for the following button:
+    <img src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.42.41%20AM.jpg" width=400>
+2. Choose "Data library", then click on the search (magnifying glass)
+    <img src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.43.50%20AM.jpg" width=400>
+3. In the search box, enter "earthquake"
+4. Find the dataset titled “Realtime Earthquakes” provided by the U.S. Geological Survey. Click on it and press the Create Map button.
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.49.01%20AM.jpg">
+
+### DATA vs MAP
+- Notice the DATA VIEW and MAP VIEW toggle
+    <img width=400 src="http://sandbox.idre.ucla.edu/sandbox/wp-content/uploads/2016/04/Screen-Shot-2016-04-25-at-4.23.13-PM.jpg">
+- Data view:
+
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%204.25.46%20PM.jpg">
+- Map view:
+
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%204.24.45%20PM.jpg">
+
+### Customize your map
+1. Click on the "wizards" icon on the right
+
+    <img width=200 src="https://github.com/uclamapshare/cartodb-workshop/blob/master/images/Screen%20Shot%202016-04-25%20at%2011.53.03%20AM.jpg">
+1. Scroll until you find "BUBBLE" as a map option, and select it
+1. For column, choose "mag" (magnitude)
+1. Experiment with the various options made available to you and note the changes on your map. 
+
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%2011.55.30%20AM.jpg">
+1. Experiment with other options: basemaps, adding elements, etc
+ 
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/changebasemaps.jpg">
+
+2. Finally, export your map and copy and paste it into the workshop <a href="https://goo.gl/Yde3w8" target="_blank">google doc's Map Gallery</a>
+    <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/Screen%20Shot%202016-04-25%20at%204.32.24%20PM.jpg">
