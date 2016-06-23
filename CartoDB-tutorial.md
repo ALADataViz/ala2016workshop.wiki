@@ -42,17 +42,27 @@ I have prepared several datasets for you to explore. Each one is a little differ
 Select a dataset and make a map. 
 
 [Get data here](https://github.com/ALADataViz/ala2016workshop/tree/master/cartodb)
- <img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/datagit.JPG">
+
+<img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/datagit.JPG">
+
 Once you are on the page with data just click on a dataset and get to the "Raw" file screen.
- <img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/rawgit.JPG">
+
+<img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/rawgit.JPG">
+
 Just click on "raw" and the file will download.
 
 Here are quick snapshots of each dataset to help you pick one!
-[Orlando crime](http://bit.ly/orlandocrime)
+
+Orlando crime](http://bit.ly/orlandocrime)
+
 [Bike lanes (existing and proposed)](http://bit.ly/orlandobikelanes)
+
 [Neighborhoods + historical landmarks](http://bit.ly/orlandohistoric)
+
 [Florida wildlife observations](http://bit.ly/floridawildlife)
+
 [Population and Census tracts 2014 ACS](http://bit.ly/OrlandoACS)
+
 [Bird Tracking Belgium](http://bit.ly/belgiumbirds)
 
 
