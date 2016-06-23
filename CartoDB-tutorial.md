@@ -37,32 +37,34 @@
 ------------------------------------
 ### Working with other data
 
-I have prepared several datasets for you to explore. Each one is a little different in content and scope. Some have points others have polygons. Some have dates and others have categories that you can interact with. Work alone or with a team. 
+I have prepared several datasets for you to explore. Each one is a little different in content and scope. Some have points others have polygons. Some have dates and others have categories that you can interact with. Some are zipfiles while others are CSV. NOTE* You can upload a shapefile to CartoDB but it must be zipped. Any files that I have that are zipped are either too large to upload as a CSV or a shapefile. I created a READ.ME file with explanations for each of the datasets. 
 
-1. Select a dataset and make a map. 
+Work alone or in groups.
+
+Select a dataset and make a map. At the end please share your maps in this [google doc](http://bit.ly/livenotesALA).
 
 [Get data here](https://github.com/ALADataViz/ala2016workshop/tree/master/cartodb)
 
 <img width=600 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/datagit.JPG">
 
-2. Once you are on the page with data just click on a dataset and get to the "view raw" file screen.
+Once you are on the page with data just click on a dataset and get to the "view raw" file screen.
 
 <img width=600 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/rawgit.JPG">
 
 Just click on "view raw" and the file will download.
 
-3. To upload your data click on "your maps" from the drop down by your name:
+To upload your data click on "your maps" from the drop down by your name:
 
 <img width=600 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/yourmaps.JPG">
 
-4. Then click on "New Dataset" at the top right hand corner of the screen:
+Then click on "New Dataset" at the top right hand corner of the screen:
 
 <img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/newdataset.JPG">
 
-5. Then click on browse and find the dataset that you just downloaded:
+Then click on browse and find the dataset that you just downloaded:
 <img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/upload.JPG">
 
-6. Lastly, connect the dataset!
+Lastly, connect the dataset!
 
 <img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/connectfile.JPG">
 
