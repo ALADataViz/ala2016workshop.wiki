@@ -43,13 +43,19 @@ Select a dataset and make a map.
 
 [Get data here](https://github.com/ALADataViz/ala2016workshop/tree/master/cartodb)
 
-<img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/datagit.JPG">
+<img width=600 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/datagit.JPG">
 
 Once you are on the page with data just click on a dataset and get to the "view raw" file screen.
 
-<img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/rawgit.JPG">
+<img width=600 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/rawgit.JPG">
 
 Just click on "view raw" and the file will download.
+
+To upload your data click on:
+
+Your maps from the drop down by your name:
+
+<img width=600 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/yourmaps.JPG"
 
 Here are quick snapshots of each dataset to help you pick one!
 
