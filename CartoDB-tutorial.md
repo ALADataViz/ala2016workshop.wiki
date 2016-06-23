@@ -85,5 +85,6 @@ Here are quick snapshots of each dataset to help you pick one!
 [Once you have made a map share it here](http://bit.ly/livenotesALA) You can export an image and then provide some context for your map choices.
 
 
+[This tutorial is based on a previous workshop done at UCLA](https://github.com/uclamapshare/cartodb-workshop/wiki)
 
 
