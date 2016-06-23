@@ -51,11 +51,22 @@ I have prepared several datasets for you to explore. Each one is a little differ
 
 Just click on "view raw" and the file will download.
 
-3. To upload your data click on:
-
-Your maps from the drop down by your name:
+3. To upload your data click on "your maps" from the drop down by your name:
 
 <img width=600 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/yourmaps.JPG">
+
+4. Then click on "New Dataset" at the top right hand corner of the screen:
+
+<img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/newdataset.JPG">
+
+5. Then click on browse and find the dataset that you just downloaded:
+<img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/upload.JPG">
+
+6. Lastly, connect the dataset!
+
+<img width=400 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/connectfile.JPG">
+
+Once you have connected a dataset it will bring you back to the familiar data and map view area where you can begin to make your map.
 
 Here are quick snapshots of each dataset to help you pick one!
 
