@@ -34,24 +34,24 @@
  
     <img width=400 src="https://raw.githubusercontent.com/uclamapshare/cartodb-workshop/master/images/changebasemaps.jpg">
 
-
+------------------------------------
 ### Working with other data
 
 I have prepared several datasets for you to explore. Each one is a little different in content and scope. Some have points others have polygons. Some have dates and others have categories that you can interact with. Work alone or with a team. 
 
-Select a dataset and make a map. 
+1. Select a dataset and make a map. 
 
 [Get data here](https://github.com/ALADataViz/ala2016workshop/tree/master/cartodb)
 
 <img width=600 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/datagit.JPG">
 
-Once you are on the page with data just click on a dataset and get to the "view raw" file screen.
+2. Once you are on the page with data just click on a dataset and get to the "view raw" file screen.
 
 <img width=600 src="https://raw.githubusercontent.com/ALADataViz/ala2016workshop/master/images/rawgit.JPG">
 
 Just click on "view raw" and the file will download.
 
-To upload your data click on:
+3. To upload your data click on:
 
 Your maps from the drop down by your name:
 
